@@ -293,7 +293,7 @@ const englishPayload: Payload = {
         startedAt: '2022-08',
         endedAt: '2024-02',
         contribution: 'Contribution: 40%',
-        skillKeywords: ['Python', 'PyTorch', 'CNN'],
+        skillKeywords: ['PyTorch', 'CNN'],
         where: 'Hallym University MMC Lab / Master’s Program',
         descriptions: [
           {
@@ -318,7 +318,7 @@ const englishPayload: Payload = {
         startedAt: '2022-02',
         endedAt: '2022-06',
         contribution: 'Contribution: 100%',
-        skillKeywords: ['Python', 'Caffe', 'DIGITS', 'CNN'],
+        skillKeywords: ['Caffe', 'DIGITS', 'CNN'],
         where: 'Samsung Medison / Vision Engineer Intern',
         descriptions: [
           {
@@ -353,7 +353,7 @@ const englishPayload: Payload = {
           'FastAPI',
           'Gemini API',
           'Docker',
-          'Google Cloud',
+          'Google Cloud Platform',
           'Git',
           'GitHub Actions(CI/CD)',
         ],

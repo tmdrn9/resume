@@ -15,7 +15,7 @@ const sideProject: ISideProject.Payload = {
         'FastAPI',
         'Gemini API',
         'Docker',
-        'Google Cloud',
+        'Google Cloud Platform',
         'Git',
         'GitHub Actions(CI/CD)',
       ],

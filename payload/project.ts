@@ -183,7 +183,7 @@ const project: IProject.Payload = {
       startedAt: '2022-08',
       endedAt: '2024-02',
       contribution: '기여도: 40%',
-      skillKeywords: ['Python', 'PyTorch', 'CNN'],
+      skillKeywords: ['PyTorch', 'CNN'],
       where: WHERE.MMC,
       descriptions: [
         {
@@ -204,7 +204,7 @@ const project: IProject.Payload = {
       startedAt: '2022-02',
       endedAt: '2022-06',
       contribution: '기여도: 100%',
-      skillKeywords: ['Python', 'Caffe', 'DIGITS', 'CNN'],
+      skillKeywords: ['Caffe', 'DIGITS', 'CNN'],
       where: WHERE.SM,
       descriptions: [
         {
