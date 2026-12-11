@@ -1,29 +1,25 @@
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { PropsWithChildren } from 'react';
-import { Row, Col, Badge } from 'reactstrap';
 import { IProfile } from './IProfile';
 import { HrefTargetBlank } from '../common';
 
 export default function ProfileContact({
   payload,
 }: PropsWithChildren<{ payload: IProfile.Contact }>) {
-  return (
-    <Row className="profile-contact-item pb-2">
-      <Col xs={1} className="text-right">
-        <FontAwesomeIcon icon={payload.icon} />
-      </Col>
-      <Col xs="auto">{createLink(payload)}</Col>
-    </Row>
-  );
+  return <div className="profile-contact-item">{createLink(payload)}</div>;
 }
 
 function createLink(payload: IProfile.Contact) {
-  if (payload.badge) {
-    return <Badge color="light">{payload.title || payload.link}</Badge>;
-  }
+  const content = (
+    <>
+      <FontAwesomeIcon className="profile-contact-icon" icon={payload.icon} />
+      <span>{payload.title || payload.link}</span>
+    </>
+  );
+
   return payload.link ? (
-    <HrefTargetBlank url={payload.link} text={payload.title} />
+    <HrefTargetBlank url={payload.link} text={content} />
   ) : (
-    <span>{payload.title}</span>
+    <span className="profile-contact-link">{content}</span>
   );
 }

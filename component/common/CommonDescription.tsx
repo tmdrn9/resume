@@ -2,6 +2,7 @@ import { CSSProperties, PropsWithChildren } from 'react';
 
 import { HrefTargetBlank } from '.';
 import { IRow } from './IRow';
+import { renderRichText } from './RichText';
 
 /** Description Recusion Generator */
 export function CommonDescription({
@@ -97,7 +98,7 @@ function Description({
     if (href && postImage) {
       return (
         <li style={getFontWeight(weight)}>
-          <HrefTargetBlank url={href} text={formatContent(content, highlightAuthor)} />{' '}
+          <HrefTargetBlank url={href} text={renderRichText(content, { highlightAuthor })} />{' '}
           {badgeComponent} <img src={postImage} alt={postImage} />
         </li>
       );
@@ -105,7 +106,7 @@ function Description({
     if (href) {
       return (
         <li style={getFontWeight(weight)}>
-          <HrefTargetBlank url={href} text={formatContent(content, highlightAuthor)} />{' '}
+          <HrefTargetBlank url={href} text={renderRichText(content, { highlightAuthor })} />{' '}
           {badgeComponent}
         </li>
       );
@@ -113,7 +114,8 @@ function Description({
     if (postHref && postImage) {
       return (
         <li style={getFontWeight(weight)}>
-          {content} {badgeComponent} <HrefTargetBlank url={postHref} text={postHref} />{' '}
+          {renderRichText(content, { highlightAuthor })} {badgeComponent}
+          <HrefTargetBlank url={postHref} text={postHref} />
           <img src={postImage} alt={postImage} />
         </li>
       );
@@ -121,14 +123,16 @@ function Description({
     if (postHref) {
       return (
         <li style={getFontWeight(weight)}>
-          {content} {badgeComponent} <HrefTargetBlank url={postHref} text={postHref} />
+          {renderRichText(content, { highlightAuthor })} {badgeComponent}{' '}
+          <HrefTargetBlank url={postHref} text={postHref} />
         </li>
       );
     }
     if (postImage) {
       return (
         <li style={getFontWeight(weight)}>
-          {content} {badgeComponent} <img src={postImage} alt={postImage} />
+          {renderRichText(content, { highlightAuthor })} {badgeComponent}{' '}
+          <img src={postImage} alt={postImage} />
         </li>
       );
     }
@@ -136,25 +140,13 @@ function Description({
       <>
         <meta name="format-detection" content="telephone=no" />
         <li style={getFontWeight(weight)}>
-          {content} {badgeComponent}
+          {renderRichText(content, { highlightAuthor })} {badgeComponent}
         </li>
       </>
     );
   })();
 
   return component;
-}
-
-function formatContent(content: string, highlightAuthor?: boolean) {
-  if (!highlightAuthor) {
-    return content;
-  }
-
-  return content
-    .split(/(Lee, S\. L\.)/g)
-    .map((part, index) =>
-      part === 'Lee, S. L.' ? <strong key={index.toString()}>{part}</strong> : part,
-    );
 }
 
 function getFontWeight(weight?: IRow.Description['weight']): CSSProperties {

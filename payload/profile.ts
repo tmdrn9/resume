@@ -1,15 +1,13 @@
-import { faEnvelope, faPhone } from '@fortawesome/free-solid-svg-icons';
+import { faEnvelope } from '@fortawesome/free-solid-svg-icons';
 import { faGithub, faLinkedin } from '@fortawesome/free-brands-svg-icons';
 
 import { IProfile } from '../component/profile/IProfile';
-import image from '../asset/victory.jpg';
 
 const profile: IProfile.Payload = {
   disable: false,
 
-  // image: 'https://resume.yowu.dev/static/image/profile_2019.png',
-  image,
   name: {
+    small: 'AI Research Engineer',
     title: '이승리',
   },
   contact: [
@@ -19,17 +17,12 @@ const profile: IProfile.Payload = {
       icon: faEnvelope,
     },
     {
-      title: 'Please contact me by email',
-      icon: faPhone,
-      badge: true,
-    },
-    {
-      title: '@tmdrn9',
+      title: 'GitHub',
       link: 'https://github.com/tmdrn9',
       icon: faGithub,
     },
     {
-      title: '@seunglee',
+      title: 'LinkedIn',
       link: 'https://linkedin.com/in/leeseunglee',
       icon: faLinkedin,
     },

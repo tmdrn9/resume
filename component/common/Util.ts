@@ -83,6 +83,22 @@ function getFormattingDurationMonths(months: number, language: 'ko' | 'en') {
   return `${years}년 ${remainingMonths}개월`;
 }
 
+function getFormattingPeriod(startedAt: string, endedAt?: string) {
+  const startedAtDate = DateTime.fromFormat(startedAt, LUXON_DATE_FORMAT.YYYY_LL).toFormat(
+    LUXON_DATE_FORMAT.YYYY_DOT_LL,
+  );
+
+  if (!endedAt) {
+    return `${startedAtDate} ~`;
+  }
+
+  const endedAtDate = DateTime.fromFormat(endedAt, LUXON_DATE_FORMAT.YYYY_LL).toFormat(
+    LUXON_DATE_FORMAT.YYYY_DOT_LL,
+  );
+
+  return `${startedAtDate} ~ ${endedAtDate}`;
+}
+
 function debug(channel: string) {
   return _debug(`yosume:${channel}`);
 }
@@ -92,6 +108,7 @@ const Util = {
   getFormattingDuration,
   getEnglishDuration,
   getFormattingDurationMonths,
+  getFormattingPeriod,
   debug,
 };
 

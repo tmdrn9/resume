@@ -4,7 +4,7 @@ const WHERE = {
   GS: '자이언트스텝 / AI Research Engineer',
   NVL: '네이버랩스 / 3D Vision Research Engineer (Intern)',
   SM: '삼성메디슨 / Vision Engineer (Intern)',
-  MMC: '한림대학교 MMC Lab Master Course',
+  MMC: '한림대학교 MMC Lab Graduate Researcher',
   preMMC: '한림대학교 MMC Lab Bachelor Course',
 };
 
@@ -22,7 +22,7 @@ const project: IProject.Payload = {
       descriptions: [
         {
           content:
-            '실내 3D Reconstructed Mesh의 품질 개선 및 영역별 재질 교체를 지원하는 3D 에셋 생성·시뮬레이션 데모 개발',
+            '실내 3D Mesh의 품질 개선 및 영역별 재질 교체를 지원하는 3D 에셋 생성·시뮬레이션 데모 개발',
           descriptions: [
             { content: 'GT가 없는 환경에서 Training-free 방식의 Mesh Refinement 설계' },
             { content: 'Semantic Texture Baking 및 PBR 생성 API 연동 시뮬레이션 뷰어 개발' },
@@ -53,7 +53,7 @@ const project: IProject.Payload = {
           ],
         },
         {
-          content: '건당 14분의 수작업 작도를 2–3초로 단축해 워크플로우를 검수 중심으로 전환',
+          content: '건당 **14분의 수작업 작도를 2–3초로 단축**해 워크플로우를 검수 중심으로 전환',
         },
       ],
     },
@@ -70,11 +70,12 @@ const project: IProject.Payload = {
             '반복적인 Scene 구성 업무 자동화를 위한 Agentic 3D Scene Generation 시스템 개발 전담',
           descriptions: [
             { content: 'LLM 기반 Scene Planning 및 Multi-module Orchestration 구조 설계' },
-            { content: 'Object Detection/Generation 모듈 구현' },
+            { content: 'MCP 기반 Tool Calling 및 Blender 연동을 위한 Custom Add-on 개발' },
+            { content: 'Object Detection/Generation 모듈 구현 및 AI 파이프라인 통합' },
           ],
         },
         {
-          content: '기존 수 시간 소요되던 작업을 사용자 상호작용 시간을 포함해 10분 내로 단축',
+          content: '기존 수 시간 소요되던 작업을 사용자 상호작용 시간을 포함해 **10분 내로 단축**',
         },
         {
           content: 'Blender 기반 자동 Scene 생성 PoC 구현 및 실무 적용',
@@ -98,10 +99,10 @@ const project: IProject.Payload = {
           ],
         },
         {
-          content: '테스트 데이터 기준 Top-1 Accuracy 87.21%, Top-5 Accuracy 98.84% 달성',
+          content: '테스트 데이터 기준 **Top-1 Accuracy 87.21%, Top-5 Accuracy 98.84% 달성**',
         },
         {
-          content: '실제 서비스 환경에서 1초 이내 검색 응답 구현 및 사내 웹 서비스 배포·운영',
+          content: '실제 서비스 환경에서 **1초 이내 검색 응답** 구현 및 사내 웹 서비스 배포·운영',
         },
       ],
     },
@@ -118,8 +119,10 @@ const project: IProject.Payload = {
           descriptions: [
             { content: '현업 인터뷰를 통한 요구사항 정의 및 AI 적용 가능성 검증' },
             { content: 'Generative AI 오픈소스 모델 조사 및 PoC 수행' },
-            { content: 'FastAPI 기반 AI 추론 API 3종 및 데모 서비스 구현' },
           ],
+        },
+        {
+          content: 'FastAPI 기반 **AI 추론 API 3종 및 데모 서비스** 구현',
         },
         {
           content: '최신 AI 기술 현황을 공유하는 사내 뉴스레터 정기 발행',
@@ -188,14 +191,14 @@ const project: IProject.Payload = {
       descriptions: [
         {
           content:
-            '홀로그래피 영상과 정형 데이터를 활용한 췌장암 진단 Multi-modal Multi-task 모델 설계·개발',
+            '홀로그래피 영상과 정형 데이터를 활용한 췌장암 진단 Multimodal Multitask 모델 설계·개발',
           descriptions: [
             { content: '홀로그래피 영상 전처리 및 정형 데이터 통합' },
-            { content: '세포주 분류와 암 분류를 동시에 수행하는 Multi-task Learning 적용' },
+            { content: '세포주 분류와 암 분류를 동시에 수행하는 Multitask Learning 적용' },
           ],
         },
         {
-          content: 'Computer Methods and Programs in Biomedicine [SCI(E) JCR top 13%] 논문 게재',
+          content: 'Computer Methods and Programs in Biomedicine [SCIE, JCR 13.6%] 논문 게재',
         },
       ],
     },
@@ -215,7 +218,7 @@ const project: IProject.Payload = {
           ],
         },
         {
-          content: '불량 검출 정확도를 약 60%에서 90% 이상으로 개선',
+          content: '불량 검출 정확도를 약 **60%에서 90% 이상으로 개선**',
         },
       ],
     },

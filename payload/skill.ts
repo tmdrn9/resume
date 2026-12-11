@@ -1,86 +1,83 @@
 import { ISkill } from '../component/skill/ISkill';
 
-const programmingLanguages: ISkill.Skill = {
-  category: 'Languages',
+const researchAreas: ISkill.Skill = {
+  category: 'Research Areas',
+  items: [
+    {
+      title: 'Computer Vision',
+    },
+    {
+      title: 'Generative AI',
+    },
+    {
+      title: '3D Reconstruction',
+    },
+    {
+      title: 'Agentic 3D Scene Generation',
+    },
+    {
+      title: 'Multimodal Retrieval',
+    },
+  ],
+};
+
+const aiDevelopment: ISkill.Skill = {
+  category: 'AI Development',
   items: [
     {
       title: 'Python',
     },
     {
-      title: 'C++',
+      title: 'PyTorch',
     },
     {
-      title: 'C',
-    },
-  ],
-};
-
-const networkSecurity: ISkill.Skill = {
-  category: 'Frameworks & Libraries',
-  items: [
-    {
-      title: 'PyTorch/JAX',
-    },
-    {
-      title: 'OpenCV',
-    },
-    {
-      title: 'scikit-learn',
-    },
-    {
-      title: 'NumPy',
-    },
-    {
-      title: 'FastAPI',
+      title: 'JAX',
     },
     {
       title: 'PyTorch3D',
     },
     {
-      title: 'Shapely',
-    },
-    {
-      title: 'Flask',
+      title: 'OpenCV',
     },
   ],
 };
 
-const misc: ISkill.Skill = {
-  category: 'Tools & IDEs',
+const engineering: ISkill.Skill = {
+  category: 'Engineering',
   items: [
     {
-      title: 'Git',
+      title: 'FastAPI',
+    },
+    {
+      title: 'MCP',
+    },
+    {
+      title: 'Blender',
+    },
+    {
+      title: 'GCP',
     },
     {
       title: 'Docker',
     },
     {
-      title: 'Linux (Ubuntu)',
+      title: 'Docker Compose',
     },
     {
-      title: 'VS Code',
+      title: 'CI/CD (GitHub Actions)',
     },
     {
-      title: 'PyCharm',
+      title: 'Linux',
     },
     {
-      title: 'GitHub',
-    },
-    {
-      title: 'Weights & Biases',
-    },
-    {
-      title: 'Notion',
-    },
-    {
-      title: 'Jira/Confluence',
+      title: 'Git',
     },
   ],
 };
 
 const skill: ISkill.Payload = {
   disable: false,
-  skills: [programmingLanguages, networkSecurity, misc],
+  skills: [researchAreas, aiDevelopment, engineering],
 };
 
 export default skill;

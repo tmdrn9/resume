@@ -5,6 +5,7 @@ import { PropsWithChildren } from 'react';
 import { IExperience } from './IExperience';
 import { Style } from '../common/Style';
 import Util from '../common/Util';
+import { renderRichText } from '../common/RichText';
 
 type PositionWithDates = IExperience.Position & {
   startedAtDate: DateTime;
@@ -98,7 +99,7 @@ export default function ExperienceRow({
             <i style={{ ...Style.gray, fontSize: '16px' }}>{position.title}</i>
             <ul className="pt-0" style={{ marginLeft: 20, paddingLeft: 0 }}>
               {position.descriptions.map((description, descIndex) => (
-                <li key={descIndex.toString()}>{description}</li>
+                <li key={descIndex.toString()}>{renderRichText(description)}</li>
               ))}
             </ul>
           </Col>

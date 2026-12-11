@@ -21,25 +21,27 @@ function Component({ payload }: PropsWithChildren<{ payload: Payload }>) {
   return (
     <CommonSection title="PUBLICATIONS" keepTitleWithChildren>
       <div className="publication-highlights" aria-label="Publication highlights">
-        <div className="publication-highlight-card">
-          <div className="publication-highlight-content">
-            <span className="publication-highlight-label">SCI(E) Publications</span>
-            <strong className="publication-highlight-value">6</strong>
-            <span className="publication-highlight-unit">papers</span>
+        <div className="publication-highlight-metrics">
+          <div className="publication-highlight-card">
+            <div className="publication-highlight-content">
+              <strong className="publication-highlight-value">6</strong>
+              <span className="publication-highlight-label">SCIE Publications</span>
+              <span className="publication-highlight-unit">papers</span>
+            </div>
           </div>
-        </div>
-        <div className="publication-highlight-card publication-highlight-card--featured">
-          <div className="publication-highlight-content">
-            <span className="publication-highlight-label">First-author · Avg. IF 5.1</span>
-            <strong className="publication-highlight-value">2</strong>
-            <span className="publication-highlight-unit">papers</span>
+          <div className="publication-highlight-card publication-highlight-card--featured">
+            <div className="publication-highlight-content">
+              <strong className="publication-highlight-value">2</strong>
+              <span className="publication-highlight-label">First-author · Avg. IF 5.1</span>
+              <span className="publication-highlight-unit">papers</span>
+            </div>
           </div>
-        </div>
-        <div className="publication-highlight-card">
-          <div className="publication-highlight-content">
-            <span className="publication-highlight-label">Domestic Conference</span>
-            <strong className="publication-highlight-value">1</strong>
-            <span className="publication-highlight-unit">paper</span>
+          <div className="publication-highlight-card">
+            <div className="publication-highlight-content">
+              <strong className="publication-highlight-value">1</strong>
+              <span className="publication-highlight-label">Domestic Conference</span>
+              <span className="publication-highlight-unit">paper</span>
+            </div>
           </div>
         </div>
       </div>

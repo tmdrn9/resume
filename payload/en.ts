@@ -8,18 +8,15 @@ const englishPayload: Payload = {
   profile: {
     ...koreanPayload.profile,
     image: undefined,
-    name: { title: 'Seung-Lee Lee', small: undefined },
-    contact: koreanPayload.profile.contact.map((contact) =>
-      contact.title === 'Please contact me by email'
-        ? { ...contact, title: 'Please contact me by email.' }
-        : contact,
-    ),
+    name: { title: 'Seung-Lee Lee', small: 'AI Research Engineer' },
   },
-  introduce: {
-    ...koreanPayload.introduce,
-    contents: [
-      "I am a research engineer specializing in generative AI and computer vision. During my master's program, I researched GANs, diffusion models, and NeRF. My industry experience includes developing and applying AI technologies such as multimodal retrieval, agentic 3D scene generation, and 3D reconstruction. I have coauthored six SCIE-indexed journal papers, including two first-author papers published in ACM TOMM and Image and Vision Computing.",
-      'My experience spans the full AI development lifecycle, from problem definition and dataset development to model design, training, evaluation, system development, and service deployment. I take ownership of unfamiliar problems and see them through to completion, with a focus on applying emerging technologies to real-world challenges and translating research into practical solutions.',
+  summary: {
+    ...koreanPayload.summary,
+    highlights: [
+      'AI Research Engineer specializing in **generative AI and computer vision**',
+      'Industry experience in **Agentic 3D Scene Generation, Multimodal Retrieval, and 3D Reconstruction**',
+      '**End-to-end** AI development, from model development to system integration and deployment',
+      'Six **SCIE-indexed journal publications**, including two first-author papers in Q1 journals',
     ],
   },
   experience: {
@@ -36,7 +33,7 @@ const englishPayload: Payload = {
             durationMonths: 6,
             includeInTotal: false,
             descriptions: [
-              'Developed an automated indoor floor plan generation pipeline, from model design to Docker packaging.',
+              'Developed an **automated indoor floor plan generation pipeline**, from model design to Docker packaging.',
               'Developed pipelines for indoor 3D reconstruction and mesh refinement.',
               'Developed an interior visualization tool with semantic texture baking and region-specific material replacement.',
             ],
@@ -52,7 +49,7 @@ const englishPayload: Payload = {
             endedAt: '2026-03',
             descriptions: [
               'Developed and introduced a generative AI–powered proof of concept for agentic 3D scene generation into production workflows.',
-              'Developed the AI pipeline and inference APIs for a natural-language search platform for video and 3D assets, and deployed it as an internal service.',
+              'Developed the AI pipeline and inference APIs for a natural-language search platform for video and 3D assets, and **deployed it as an internal service**.',
               'Developed an internal AI playground to evaluate solutions to content production challenges, select suitable open-source models, and make them available through APIs.',
               'Conducted monthly paper reviews and wrote an internal newsletter covering developments in AI.',
             ],
@@ -117,7 +114,7 @@ const englishPayload: Payload = {
         descriptions: [
           {
             content:
-              'Designed and developed a pipeline to automatically generate indoor floor plans from reconstructed 3D meshes.',
+              'Designed and developed a pipeline to automatically generate indoor floor plans from 3D meshes.',
             descriptions: [
               {
                 content:
@@ -135,7 +132,7 @@ const englishPayload: Payload = {
           },
           {
             content:
-              'Reduced floor plan generation time from 14 minutes of manual drafting to 2–3 seconds of automated processing, shifting the workflow from drafting to review.',
+              'Reduced floor plan generation time from **14 minutes of manual drafting to 2–3 seconds** of automated processing, shifting the workflow from drafting to review.',
           },
         ],
       },
@@ -149,18 +146,25 @@ const englishPayload: Payload = {
         descriptions: [
           {
             content:
-              'Independently developedan agentic 3D scene generation system to automate repetitive scene assembly tasks.',
+              'Independently developed an agentic 3D scene generation system to automate repetitive scene assembly tasks.',
             descriptions: [
               {
                 content:
                   'Designed an architecture for LLM-based scene planning and orchestration across multiple modules.',
               },
-              { content: 'Implemented object detection and 3D object generation modules.' },
+              {
+                content:
+                  'Developed a custom Blender add-on to enable MCP-based tool calling and Blender integration.',
+              },
+              {
+                content:
+                  'Implemented object detection and 3D object generation modules and integrated them into the AI pipeline.',
+              },
             ],
           },
           {
             content:
-              'Reduced workflows that previously took several hours to under 10 minutes, including user interaction time.',
+              'Reduced workflows that previously took several hours to **under 10 minutes**, including user interaction time.',
           },
           {
             content:
@@ -196,11 +200,11 @@ const englishPayload: Payload = {
           },
           {
             content:
-              'Achieved Top-1 accuracy of 87.21% and Top-5 accuracy of 98.84% on the test set.',
+              'Achieved **Top-1 accuracy of 87.21% and Top-5 accuracy of 98.84%** on the test set.',
           },
           {
             content:
-              'Implemented search responses within one second in production and deployed and operated the platform as an internal web service.',
+              'Achieved **search response times under one second** in production and deployed and operated the platform as an internal web service.',
           },
         ],
       },
@@ -223,11 +227,11 @@ const englishPayload: Payload = {
                 content:
                   'Evaluated open-source generative AI models and developed proofs of concept.',
               },
-              {
-                content:
-                  'Developed three AI inference APIs with FastAPI and built demo applications.',
-              },
             ],
+          },
+          {
+            content:
+              'Developed **three AI inference APIs with FastAPI and built demo applications**.',
           },
           { content: 'Published a regular internal newsletter covering developments in AI.' },
         ],
@@ -238,7 +242,7 @@ const englishPayload: Payload = {
         endedAt: '2025-11',
         contribution: 'Contribution: 80%',
         skillKeywords: ['PyTorch', 'PyTorch3D', 'NeRF', 'MeshLab'],
-        where: 'Hallym University MMC Lab / Master’s Program',
+        where: 'Hallym University MMC Lab / Graduate Researcher',
         descriptions: [
           {
             content:
@@ -269,7 +273,7 @@ const englishPayload: Payload = {
         endedAt: '2024-06',
         contribution: 'Contribution: 70%',
         skillKeywords: ['PyTorch', 'Diffusion Models', 'Transformer', 'U-Net', 'FFT', 'Docker'],
-        where: 'Hallym University MMC Lab / Master’s Program',
+        where: 'Hallym University MMC Lab / Graduate Researcher',
         descriptions: [
           {
             content:
@@ -294,7 +298,7 @@ const englishPayload: Payload = {
         endedAt: '2024-02',
         contribution: 'Contribution: 40%',
         skillKeywords: ['PyTorch', 'CNN'],
-        where: 'Hallym University MMC Lab / Master’s Program',
+        where: 'Hallym University MMC Lab / Graduate Researcher',
         descriptions: [
           {
             content:
@@ -309,7 +313,7 @@ const englishPayload: Payload = {
           },
           {
             content:
-              'Published the research in Computer Methods and Programs in Biomedicine (SCI(E), JCR top 13%).',
+              'Published the research in Computer Methods and Programs in Biomedicine (SCIE, JCR 13.6%).',
           },
         ],
       },
@@ -333,7 +337,7 @@ const englishPayload: Payload = {
             ],
           },
           {
-            content: 'Improved defect detection accuracy from approximately 60% to over 90%.',
+            content: 'Improved defect detection accuracy from approximately **60% to over 90%**.',
           },
         ],
       },
@@ -353,9 +357,9 @@ const englishPayload: Payload = {
           'FastAPI',
           'Gemini API',
           'Docker',
-          'Google Cloud Platform',
+          'GCP',
           'Git',
-          'GitHub Actions(CI/CD)',
+          'CI/CD (GitHub Actions)',
         ],
         where: 'AI-powered 3D body analysis service',
         descriptions: [

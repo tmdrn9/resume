@@ -20,17 +20,21 @@ export const Skill = {
 
 function Component({ payload }: PropsWithChildren<{ payload: Payload }>) {
   return (
-    <CommonSection title="SKILLS" titleRight={createTooltip(payload.tooltip)} keepTitleWithChildren>
-      {payload.skills.map((skill, index) => (
-        <SkillRow key={index.toString()} skill={skill} index={index} />
+    <CommonSection
+      title="SKILLS"
+      titleRight={<SkillTooltip content={payload.tooltip || ''} />}
+      keepTitleWithChildren
+    >
+      {payload.skills.map((skill) => (
+        <SkillRow key={skill.category} skill={skill} />
       ))}
     </CommonSection>
   );
 }
 
-function createTooltip(content?: string) {
+function SkillTooltip({ content }: { content: string }) {
   if (!content) {
-    return '';
+    return null;
   }
 
   const [tooltipOpen, setTooltipOpen] = useState(false);

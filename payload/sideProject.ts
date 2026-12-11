@@ -15,9 +15,9 @@ const sideProject: ISideProject.Payload = {
         'FastAPI',
         'Gemini API',
         'Docker',
-        'Google Cloud Platform',
+        'GCP',
         'Git',
-        'GitHub Actions(CI/CD)',
+        'CI/CD (GitHub Actions)',
       ],
       where: 'AI 기반 3D 체형 분석 서비스',
       descriptions: [

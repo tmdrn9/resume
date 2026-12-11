@@ -14,8 +14,8 @@ const experience: IExperience.Payload = {
           durationMonths: 6,
           includeInTotal: false,
           descriptions: [
-            '실내 도면 생성 자동화 파이프라인 개발 및 모델 설계 · Docker기반 패키징까지 전 과정 수행',
-            '실내 공간 3D Reconstruction 및 Mesh Geometry Refinement',
+            '**실내 도면 생성 자동화** 파이프라인 개발 및 모델 설계 · Docker 기반 패키징까지 **전 과정 수행**',
+            '실내 공간 3D Reconstruction 및 Mesh Refinement',
             'Semantic Texture Baking 및 재질 교체 시뮬레이션 뷰어 개발',
           ],
         },
@@ -29,8 +29,8 @@ const experience: IExperience.Payload = {
           startedAt: '2025-07',
           endedAt: '2026-03',
           descriptions: [
-            'Generative AI 기반 Agentic 3D Scene Generation PoC 개발 및 실제 업무에 도입',
-            '자연어 기반 비디오·3D 에셋 검색 플랫폼의 AI 파이프라인 및 추론 API 개발, 사내 서비스 배포',
+            'Generative AI 기반 **Agentic 3D Scene Generation PoC 개발 및 실제 업무 도입**',
+            '자연어 기반 비디오·3D 에셋 검색 플랫폼의 AI 파이프라인 및 추론 API 개발, **사내 서비스 배포**',
             '사내 AI모델 활용을 위한 Playground 서비스 개발: 실무 페인포인트의 AI해결 가능성 검증(PoC), 최적 오픈소스 선정 및 API화',
             '매달 논문 리뷰 및 AI 뉴스레터 작성을 통한 최신 기술 현황 공유',
           ],

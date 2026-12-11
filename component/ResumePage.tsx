@@ -3,7 +3,7 @@ import { NextSeo } from 'next-seo';
 import { Education } from './education';
 import { Experience } from './experience';
 import { Footer } from './footer';
-import { Introduce } from './introduce';
+import { Summary } from './summary';
 import { Profile } from './profile';
 import { Project } from './project';
 import { SideProject } from './sideProject';
@@ -33,12 +33,12 @@ export function ResumePage({ payload, language }: { payload: Payload; language: 
       <main lang={language}>
         <div className="resume-container">
           <Profile.Component payload={payload.profile} />
-          <Introduce.Component payload={payload.introduce} />
+          <Summary.Component payload={payload.summary} />
+          <Skill.Component payload={payload.skill} />
           <Experience.Component payload={payload.experience} />
           <Article.Component payload={payload.article} />
           <Project.Component payload={payload.project} />
           <SideProject.Component payload={payload.sideProject} />
-          <Skill.Component payload={payload.skill} />
           <Education.Component payload={payload.education} />
           <Footer.Component payload={payload.footer} />
         </div>
