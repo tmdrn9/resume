@@ -35,11 +35,11 @@ export function ResumePage({ payload, language }: { payload: Payload; language: 
           <Profile.Component payload={payload.profile} />
           <Summary.Component payload={payload.summary} />
           <Skill.Component payload={payload.skill} />
+          <Education.Component payload={payload.education} />
           <Experience.Component payload={payload.experience} />
-          <Article.Component payload={payload.article} />
           <Project.Component payload={payload.project} />
           <SideProject.Component payload={payload.sideProject} />
-          <Education.Component payload={payload.education} />
+          <Article.Component payload={payload.article} />
           <Footer.Component payload={payload.footer} />
         </div>
       </main>

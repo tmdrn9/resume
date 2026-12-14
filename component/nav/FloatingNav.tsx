@@ -13,23 +13,36 @@ export function FloatingNav() {
   const isDesktop = useMediaQuery('(min-width: 992px)');
 
   useEffect(() => {
-    const sections = document.querySelectorAll('section[aria-labelledby]');
-    const navItems: NavItem[] = [];
-    sections.forEach((section) => {
-      const labelId = section.getAttribute('aria-labelledby');
-      if (labelId) {
-        const heading = document.getElementById(labelId);
-        if (heading) {
-          const titleElement = heading.querySelector('[data-section-title]');
-          const title = titleElement?.textContent?.trim() || heading.textContent?.trim() || '';
-          navItems.push({
-            id: labelId,
-            title,
-          });
+    const updateItems = () => {
+      const sections = document.querySelectorAll('section[aria-labelledby]');
+      const navItems: NavItem[] = [];
+      sections.forEach((section) => {
+        const labelId = section.getAttribute('aria-labelledby');
+        if (labelId) {
+          const heading = document.getElementById(labelId);
+          if (heading) {
+            const titleElement = heading.querySelector('[data-section-title]');
+            const title = titleElement?.textContent?.trim() || heading.textContent?.trim() || '';
+            navItems.push({
+              id: labelId,
+              title,
+            });
+          }
         }
-      }
-    });
-    setItems(navItems);
+      });
+      setItems(navItems);
+    };
+
+    updateItems();
+
+    const resumeContainer = document.querySelector('.resume-container');
+    if (!resumeContainer) {
+      return undefined;
+    }
+
+    const observer = new MutationObserver(updateItems);
+    observer.observe(resumeContainer, { childList: true });
+    return () => observer.disconnect();
   }, []);
 
   useEffect(() => {

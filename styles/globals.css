@@ -639,6 +639,15 @@
     page-break-inside: avoid !important;
   }
 
+  /* Allow the first project to begin in any remaining space on page one.
+     The entry can continue on the following page instead of leaving a gap. */
+  .project-print-block:first-child,
+  .project-print-block:first-child .project-item {
+    display: block !important;
+    break-inside: auto !important;
+    page-break-inside: auto !important;
+  }
+
   /* Korean project descriptions need tighter spacing to leave room for
      Side Project on page three without removing any content. */
   main[lang='ko'] .project-list {

@@ -7,16 +7,16 @@ const researchAreas: ISkill.Skill = {
       title: 'Computer Vision',
     },
     {
+      title: 'Detection & Segmentation',
+    },
+    {
       title: 'Generative AI',
     },
     {
-      title: '3D Reconstruction',
+      title: '3D Vision',
     },
     {
-      title: 'Agentic 3D Scene Generation',
-    },
-    {
-      title: 'Multimodal Retrieval',
+      title: 'Multimodal AI & Retrieval',
     },
   ],
 };
@@ -31,7 +31,7 @@ const aiDevelopment: ISkill.Skill = {
       title: 'PyTorch',
     },
     {
-      title: 'JAX',
+      title: 'JAX/Flax',
     },
     {
       title: 'PyTorch3D',
@@ -49,19 +49,13 @@ const engineering: ISkill.Skill = {
       title: 'FastAPI',
     },
     {
-      title: 'MCP',
-    },
-    {
-      title: 'Blender',
-    },
-    {
-      title: 'GCP',
-    },
-    {
       title: 'Docker',
     },
     {
       title: 'Docker Compose',
+    },
+    {
+      title: 'GCP',
     },
     {
       title: 'CI/CD (GitHub Actions)',
@@ -71,6 +65,12 @@ const engineering: ISkill.Skill = {
     },
     {
       title: 'Git',
+    },
+    {
+      title: 'MCP',
+    },
+    {
+      title: 'Blender',
     },
   ],
 };

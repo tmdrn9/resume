@@ -26,21 +26,20 @@ function Component({ payload }: PropsWithChildren<{ payload: Payload }>) {
             <div className="publication-highlight-content">
               <strong className="publication-highlight-value">6</strong>
               <span className="publication-highlight-label">SCIE Publications</span>
-              <span className="publication-highlight-unit">papers</span>
             </div>
           </div>
           <div className="publication-highlight-card publication-highlight-card--featured">
             <div className="publication-highlight-content">
               <strong className="publication-highlight-value">2</strong>
-              <span className="publication-highlight-label">First-author · Avg. IF 5.1</span>
-              <span className="publication-highlight-unit">papers</span>
+              <span className="publication-highlight-label">
+                First-author (ACM TOMM, Image and Vision Computing)
+              </span>
             </div>
           </div>
           <div className="publication-highlight-card">
             <div className="publication-highlight-content">
               <strong className="publication-highlight-value">1</strong>
               <span className="publication-highlight-label">Domestic Conference</span>
-              <span className="publication-highlight-unit">paper</span>
             </div>
           </div>
         </div>

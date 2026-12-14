@@ -13,9 +13,9 @@ const englishPayload: Payload = {
   summary: {
     ...koreanPayload.summary,
     highlights: [
-      'AI Research Engineer specializing in **generative AI and computer vision**',
-      'Industry experience in **Agentic 3D Scene Generation, Multimodal Retrieval, and 3D Reconstruction**',
-      '**End-to-end** AI development, from model development to system integration and deployment',
+      'AI Research Engineer specializing in **computer vision and generative AI**',
+      'Experience in **vision model design, training, and performance optimization**, as well as 3D vision, generative AI, and multimodal AI',
+      '**End-to-end** AI development, from dataset construction and model development and validation to inference API development and service deployment',
       'Six **SCIE-indexed journal publications**, including two first-author papers in Q1 journals',
     ],
   },
@@ -33,8 +33,8 @@ const englishPayload: Payload = {
             durationMonths: 6,
             includeInTotal: false,
             descriptions: [
-              'Developed an **automated indoor floor plan generation pipeline**, from model design to Docker packaging.',
-              'Developed pipelines for indoor 3D reconstruction and mesh refinement.',
+              'Designed and trained **vision models for automated indoor floor plan generation** and developed the inference pipeline (Room mAP50-95: 0.88; Door F1-score: 0.96).',
+              'Developed a **training-free 3D mesh refinement** pipeline for indoor data without ground-truth meshes.',
               'Developed an interior visualization tool with semantic texture baking and region-specific material replacement.',
             ],
           },
@@ -48,8 +48,8 @@ const englishPayload: Payload = {
             startedAt: '2025-07',
             endedAt: '2026-03',
             descriptions: [
-              'Developed and introduced a generative AI–powered proof of concept for agentic 3D scene generation into production workflows.',
-              'Developed the AI pipeline and inference APIs for a natural-language search platform for video and 3D assets, and **deployed it as an internal service**.',
+              'Developed the AI pipeline and inference APIs for a **natural-language video and 3D asset search platform** and **deployed it as an internal service** (Top-1 accuracy: 87.21%).',
+              'Developed and introduced a generative AI-powered proof of concept for agentic 3D scene generation into production workflows.',
               'Developed an internal AI playground to evaluate solutions to content production challenges, select suitable open-source models, and make them available through APIs.',
               'Conducted monthly paper reviews and wrote an internal newsletter covering developments in AI.',
             ],
@@ -65,7 +65,7 @@ const englishPayload: Payload = {
             endedAt: '2022-06',
             includeInTotal: false,
             descriptions: [
-              'Developed and validated an AI model for detecting defects in ultrasound medical devices.',
+              'Developed and validated an AI model for **detecting defects in ultrasound medical devices** (improved accuracy from approximately 60% to over 90%).',
               'Reviewed recent research and presented findings at internal seminars.',
             ],
           },
@@ -396,13 +396,13 @@ const englishPayload: Payload = {
     list: [
       {
         title: 'Hallym University',
-        subTitle: 'M.S. in Computer Science (GPA: 4.42/4.5)',
+        subTitle: 'M.S. in Computer Science | GPA: 4.42/4.5',
         startedAt: '2022-09',
         endedAt: '2024-08',
       },
       {
         title: 'Hallym University',
-        subTitle: 'B.S. in Electronic Engineering and Big Data (GPA: 3.99/4.5)',
+        subTitle: 'B.S. in Electronic Engineering (Double Major in Big Data) | GPA: 3.99/4.5',
         startedAt: '2018-03',
         endedAt: '2022-08',
       },
