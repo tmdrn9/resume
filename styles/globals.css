@@ -381,6 +381,12 @@
   content: '·';
 }
 
+/* Keep each skill name intact; wrap between skills rather than within a name. */
+.skill-inline-item {
+  display: inline-block;
+  white-space: nowrap;
+}
+
 .editorial-section[aria-labelledby='section-education'] .common-row-item > hr {
   display: none;
 }
